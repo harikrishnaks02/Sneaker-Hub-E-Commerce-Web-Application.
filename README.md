@@ -1,8 +1,40 @@
-# Sneaker-Hub-E-Commerce-Web-Application.
-Sneaker Hub is a responsive e-commerce web application developed using HTML, CSS, JavaScript, and JSON-based data management. The platform allows users to browse sneaker collections, search and filter products, manage shopping carts and wishlists, and enjoy features such as dark mode and dynamic pagination. User data is stored using Local Storage to maintain cart and wishlist information across sessions, providing a seamless shopping experience.
+# Sneaker Hub - E-Commerce Web Application
 
-Developed a responsive e-commerce web application for sneaker shopping.
-Implemented product search, filtering, wishlist management, and shopping cart functionality.
-Added dark/light mode support and dynamic pagination for improved user experience.
-Utilized HTML, CSS, JavaScript, JSON, and Local Storage for efficient data management and persistence.
-Designed a mobile-friendly interface with responsive layouts and interactive UI components.
+## Overview
+Sneaker Hub is a responsive e-commerce web application designed for sneaker enthusiasts. The platform allows users to browse sneaker collections, search and filter products, manage shopping carts and wishlists, and enjoy a modern shopping experience with dark mode support.
+
+## Features
+- Product Search and Filtering
+- Shopping Cart Management
+- Wishlist Functionality
+- Dark Mode / Light Mode
+- Dynamic Pagination
+- Responsive Design
+- Product Details Display
+- Local Storage Data Persistence
+
+## Technologies Used
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- JSON Database
+- Local Storage API
+- Git & GitHub
+
+## Project Modules
+- Product Display Module
+- Search & Filter Module
+- Shopping Cart Module
+- Wishlist Module
+- Theme Engine Module
+- Dynamic Pagination Module
+
+## Key Highlights
+- Responsive user interface for desktop and mobile devices.
+- Real-time cart and wishlist updates.
+- Persistent storage using browser Local Storage.
+- Dynamic product rendering from JSON data.
+- Clean and user-friendly shopping experience.
+
+## Author
+Hari Krishna K S
